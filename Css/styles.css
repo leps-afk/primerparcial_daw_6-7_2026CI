@@ -1,0 +1,75 @@
+:root{
+    --blanco: #FFFFFF;
+    --moradito: #958D99;
+    --secundario: rgba(255, 193, 7, 1);
+
+
+    
+}
+
+html{
+    font-size: 62.%;
+}
+body {
+    font-size: 16px;
+    font-family: "krub", sans-serif;
+}
+/*esas dos lineas permiten que 1 rem= 10 pixeles*/
+
+.titulo{
+    text-align:center ;
+    font-size: 3.8rem;
+    /*color: blueviolet;*/
+    color: var(--moradito);
+
+
+}
+h1{
+    /*text-align: right;*/
+    text-align: center;
+    /*color: darkmagenta;
+    text-transform: uppercase;*/
+    font-size: 3.8rem;
+}
+span{
+    
+    color:chartreuse !important;
+}
+span{
+    font-size: 2rem;
+    color: rgba(139, 0, 139, 0.849);
+}
+.titulo span {
+    /*a todos los spam que pertenezca a h2 */
+    font-size: 1rem;
+    color: var(--secundario);
+}
+.contenedor{
+    width: 120rem;
+    margin-top: 0rem;
+    margin-right: auto;
+    margin-bottom: 0rem;
+    margin-left: auto;
+    /*margin: 0 auto 0 auto*/
+
+}
+.nav-bg{
+    background-color: var(--moradito);
+
+}
+
+.nav-principal{
+    padding: 1rem;
+    display: flex;
+    flex-direction: row;/*por defecto es row*/
+    justify-content: space-around;
+
+
+}
+
+.nav-principal a{
+    /*background-color: var(--secundario);
+    display: inline;*/
+    color: var(--blanco);
+    text-decoration: none;
+}
